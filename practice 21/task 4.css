@@ -1,0 +1,39 @@
+*{
+    text-align: center;
+}
+
+#MainTopic{
+    color: blue;
+}
+
+h1,h3,h5{
+    font-style: italic;
+}
+
+.a{
+    background:cornflowerblue;
+    color: white;
+}
+
+div button{
+    background-color: purple;
+    color: azure;
+}
+
+
+button :hover {
+    ackground-color: yellow;
+    color: blue;
+}
+
+p:nth-of-type(2n) { 
+color: yellow; 
+} 
+
+h1 ::first-letter {
+    color: red;
+}
+
+#yes:checked + label { 
+color: darkgreen; 
+}
