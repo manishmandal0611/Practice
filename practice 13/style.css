@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: skyblue;
+    padding: 30px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap; /* flex wrap ka use esliye kiya jaata hai ki chipke na jaada*/
+}
+
+.card{
+    height: 300px;
+    width: 250px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 10px 10px 20px black;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    padding: 20px;    
+}
+
+.card img{
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.card p{
+    font-size: 14px;
+    font-weight: 600;
+    color: #555; 
+    text-align: center;
+}
+
+.card h2{
+    font-weight: 500;
+    font-size: 26px;
+}
+
+.card button{
+    border-radius: 50px;
+    padding: 10px 30px;
+    background-color: rgb(36, 182, 255);
+    border: none;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    border: 2px solid rgb(36, 182, 255);
+}
+
+.card button:hover{
+    background-color: transparent;
+    color: rgb(36, 182, 255);
+}

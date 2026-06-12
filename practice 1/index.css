@@ -1,0 +1,25 @@
+div{
+    height: 100px;
+    width: 400;
+    background-color: aqua;
+    /* border-width: 5px;
+    border-style: groove;
+    border-color: blue; */
+    border: 5px groove blue;
+    border-radius: 15px;
+
+}
+
+h1{
+    border-width: 2p;
+    border-style: solid;
+    border-color: blueviolet;
+}
+
+button{
+    color: black;
+    background-color: aquamarine;
+    border: 3px;
+    border-style: double;
+    border-color: chocolate;
+}

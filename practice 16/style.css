@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  background-color: white;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 80px;
+  background-color: cornflowerblue;
+}
+
+.hero{
+  text-align: center;
+}
+
+button{
+  background-color: aquamarine;
+  border-radius: 5px;
+  font-size: large;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.About{
+  text-align: center; padding: 50px;
+}
+
+footer{
+  text-align: center; padding: 20px;
+}

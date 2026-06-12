@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+#Outer{
+    height: 100%;
+    width: 100%;
+    background-color:rgb(255, 228, 228);
+}
+
+#Name{
+    height: 200px;
+    color: white;
+    width: 100%;
+    background-color: blue;
+    text-align: center;
+    font-size: 50px;
+    font-weight: 300;
+    text-transform: capitalize;
+}
+
+#About{
+    height: 150px;
+    width: 80%;
+    color: black;
+    margin-left: 150px;
+    background-color:white;
+    text-align: center;
+    text-transform: capitalize;
+    font-size: 30px;
+    font-weight: 900;
+}
+
+#Education{
+    height: 250px;
+    width: 80%;
+    color: black;
+    margin-left: 150px;
+    background-color:rgb(220, 237, 248);
+    text-align: center;
+    text-transform: capitalize;
+    font-size: large;
+    font-weight: bold;
+}
+
+.b1{
+    height: 70px;
+    width: 80%;
+    background-color: white;
+    margin-left: 120px;
+    margin-top: 20px;
+}
+
+.b2{
+    height: 70px;
+    width: 80%;
+    background-color: white;
+    margin-left: 120px;
+    margin-top: 20px;
+}
+
+#Skills{
+    height: 150px;
+    width: 80%;
+    color: black;
+    margin-left: 10px;
+    background-color:white;
+    text-align: center;
+    text-transform: capitalize;
+    font-size: 30px;
+    font-weight: 900;
+}
